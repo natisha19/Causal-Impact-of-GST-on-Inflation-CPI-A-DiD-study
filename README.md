@@ -20,10 +20,6 @@ We combine **NLP-based semantic mapping** with **econometric causal inference** 
 ### 🔹 1. Semantic Micro-to-Macro Assignment (SMMA)
 
 * Uses **Sentence Transformers** to map GST items → CPI groups
-* Achieves:
-
-  * 67.7% Top-1 accuracy
-  * 70.9% Top-3 semantic accuracy 
 
 ---
 
